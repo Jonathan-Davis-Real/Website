@@ -109,6 +109,19 @@ function HomePage({ lineHeightPixels, currentFrame, audioRef, playHoverSound, mu
                         alt="Sticky note"
                     />
                 </button>
+                <button
+                    type="button"
+                    className="project-link"
+                    onClick={() => onNavigate('schoolProject3Page')}
+                    onMouseEnter={() => playHoverSound && playHoverSound()}
+                >
+                    <span className="project-title">Project3</span>
+                    <img
+                        src = {sticky}
+                        style={{ height: `${lineHeightPixels * 4}px` }}
+                        alt="Sticky note"
+                    />
+                </button>
 
 
             </div>

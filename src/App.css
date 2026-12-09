@@ -401,3 +401,9 @@ image, img {
 .social:hover, .image:hover, img:hover, link:hover{
   background-size: 100% 100%;
 }
+
+.project3-flip-page img,
+.project3-flip-page img:hover {
+  background-image: none;
+  transition: none;
+}

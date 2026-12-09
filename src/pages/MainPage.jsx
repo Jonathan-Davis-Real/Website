@@ -38,6 +38,7 @@ import AboutMePage from './AboutMePage.jsx';
 import CurrentProjects from './CurrentProjects.jsx';
 import SchoolProject1 from './SchoolProject1.jsx';
 import SchoolProject2 from './SchoolProject2.jsx';
+import ScholProject3 from './ScholProject3.jsx';
 import SnakePage from './games/snake.jsx';
 
 import { Tooltip } from 'react-tooltip';
@@ -314,6 +315,13 @@ function MainPage() {
                         case 'schoolProject2Page':
                             return (
                             <SchoolProject2
+                                lineHeightPixels={lineHeightPixels}
+                                marginSize={marginSize}
+                            />
+                            );
+                        case 'schoolProject3Page':
+                            return (
+                            <ScholProject3
                                 lineHeightPixels={lineHeightPixels}
                                 marginSize={marginSize}
                             />
